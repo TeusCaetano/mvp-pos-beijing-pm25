@@ -1,0 +1,30 @@
+# Claude / assistente (nunca versionar)
+.claude/
+.claude*
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json
+*.claude.*
+.anthropic/
+
+# Material interno de trabalho
+PLANO_MVP.md
+docs/
+rascunhos/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+dados/
+notebook/Template_MVP_Revisado.ipynb
+escolha_base.md
