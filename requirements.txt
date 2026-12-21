@@ -1,5 +1,7 @@
-pandas==3.0.1
-numpy==2.4.3
-matplotlib==3.10.8
-seaborn==0.13.2
-scipy==1.18.1
+# Ambiente de teste local: Python 3.14, pandas 3.0.1, numpy 2.4.3, matplotlib 3.10.8, seaborn 0.13.2, scipy 1.18.1
+# (o notebook também foi executado com pandas 2.x; ver faixas abaixo). O Colab já traz estas bibliotecas.
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+seaborn>=0.13
